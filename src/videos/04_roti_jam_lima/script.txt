@@ -1,0 +1,9 @@
+[hook] Setiap jam lima sore, satu roti hilang dari rak — dan tidak ada yang membelinya.
+[tokoh] Baker menghitung rotinya setiap pagi: dua puluh loyang, selalu pas. Jam lima sore, tinggal sembilan belas.
+[korban1] Baker menuduh anak itu — ia selalu nongkrong di depan toko jam lima sore. Anak itu bersumpah tidak pernah mengambil apa-apa.
+[korban2] Nenek bilang ia melihat bayangan di depan rak. Polisi pun dipanggil.
+[bukti] Polisi memeriksa: laci kasir pas, pintu terkunci dari dalam, jendela tertutup. Tidak ada jejak sama sekali.
+[selidik] Polisi mengintai di balik rak, menunggu jam lima sore.
+[temu] Tepat jam lima, baker sendiri yang mengambil roti itu — dan membawanya ke ruang belakang.
+[penjelasan] Ternyata roti itu roti pajangan, dari kayu. Setiap hari jam lima, baker menurunkannya saat toko tutup — lalu lupa.
+[end] Besoknya jam lima sore, satu roti hilang lagi — dan kali ini semua orang menonton sambil tersenyum.
